@@ -47,7 +47,7 @@ All three services (`nginx_cont`, `django_cont`, and `db_cont`) running cleanly 
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/django-notes-app.git
+   git clone https://github.com/eshantsharma001/django-notes-app.git
    cd django-notes-app
    ```
 
