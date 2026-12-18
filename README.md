@@ -1,6 +1,6 @@
 # Full-Stack Notes App (React + Django + MySQL + Nginx on AWS EC2)
 
-**Author:** Eshant Sharma ([eshantsharma001](https://github.com{USER}{USER}))
+**Author:** Eshant Sharma ([eshantsharma001](https://github.com{USER}))
 
 A containerized, multi-tier Notes web application built with **React**, **Django REST Framework**, and **MySQL**, served behind an **Nginx** reverse proxy and deployed on **AWS EC2** using **Docker Compose**.
 
@@ -47,7 +47,7 @@ All three services (`nginx_cont`, `django_cont`, and `db_cont`) running cleanly 
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com{USER}/django-notes-app.git{USER}/django-notes-app.git
+   git clone https://github.com/django-notes-app.git
    cd django-notes-app
    ```
 
